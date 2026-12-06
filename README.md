@@ -56,7 +56,7 @@ ctest --test-dir build/windows-x64 --output-on-failure
 .\build\windows-x64\StockManager.exe
 ```
 
-No Linux, use GCC ou Clang e CMake.
+No Linux, use GCC ou Clang e CMake. A compilação e a execução em Linux ainda aguardam validação.
 
 ```sh
 cmake -S . -B build/linux -DCMAKE_BUILD_TYPE=Release
