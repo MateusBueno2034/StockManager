@@ -1,0 +1,19 @@
+StockManager 0.1.0
+Windows 10/11 x64
+
+1. Extraia todo o ZIP.
+2. Abra StockManager.exe com um duplo clique.
+3. Use a barra lateral da janela para navegar.
+4. Em Produtos, clique em Novo produto para cadastrar mercadorias.
+5. Use Movimentações para registrar entradas, saídas e ajustes.
+6. Em Relatórios, selecione um relatório e clique em Exportar CSV.
+7. Use Backups para gravar ou restaurar uma cópia local.
+
+Os dados ficam em %LOCALAPPDATA%\StockManager.
+Os relatórios ficam na subpasta relatorios do diretório de dados.
+
+Para testar com dados separados, execute no PowerShell:
+  .\StockManager.exe --dados "$env:TEMP\StockManager-teste"
+
+O arquivo LICENSE acompanha esta distribuição. A pasta licencas contém os
+avisos dos componentes de runtime incorporados pelo compilador.
